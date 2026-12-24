@@ -19,7 +19,7 @@ An end to end project combining data cleaning, statistical analysis, and a live 
 | File | Description |
 |---|---|
 | `case_study_retail_sales_automation.md` | Full write up: decisions, findings, bugs hit and fixed, and reflections |
-| `retail_sales_pipeline.py` | The complete, commented Python pipeline: clean, analyze, chart, and generate an AI summary |
+| `Retail_Sales.ipynb` | The Python notebook: clean, analyze, chart, and generate an AI summary |
 | `n8n_code_node.js` | The JavaScript logic powering the live n8n automation |
 | `cleaned_retail_sales.csv` | The dataset after cleaning, ready for the script to analyze |
 | `chart_seasonality.png`, `chart_top_items.png`, `chart_payment_method.png`, `chart_location.png` | The four supporting charts referenced in the case study |
@@ -35,13 +35,13 @@ Sourced from Kaggle: https://github.com/FaizanAliData/Retail-sales_AI-automation
 ## Running it yourself
 
 ```
-pip install pandas matplotlib openai
+pip install pandas matplotlib openai jupyter
 ```
 
-Set an `OPENAI_API_KEY` environment variable, then run:
+Set an `OPENAI_API_KEY` environment variable, then open the notebook and run all cells:
 
 ```
-python retail_sales_pipeline.py
+jupyter notebook Retail_Sales.ipynb
 ```
 
 This will clean the data, print the four core findings, save four chart images, and print an AI generated summary to the console.
